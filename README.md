@@ -1,71 +1,44 @@
-<h1 align="center">Hi 👋, I'm Mohsin Zaheer</h1>
-<h3 align="center"> Full Stack Developer | Backend Focused  | 3+ Years of Experience</h3>
+# Hi, I'm Mohsin Zaheer
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=oaymohsin&label=Profile%20views&color=0e75b6&style=flat" alt="oaymohsin" />
+**Senior Software Engineer | Full Stack, Backend Focused | AI and RAG | 4+ Years of Experience**
+
+I build production systems with Node.js, NestJS, React and Next.js, from data model to deployment. Currently at MilestoneZero, working on e-commerce order management.
+
+[Portfolio](https://www.mohsinzaheer.com/) · [LinkedIn](https://www.linkedin.com/in/mohsin-zaheer-72b992245) · [CV](https://www.mohsinzaheer.com/assets/Mohsin_Zaheer_Senior_Software_Engineer_CV.pdf) · [Email](mailto:mohsinxaheer@gmail.com)
+
+## Production work
+
+Most of my work is in private company repositories, so the code isn't public. The case studies explain what I built and how.
+
+- **InMind**: order management platform for e-commerce brands. 10M+ orders processed for 100+ brands. NestJS, MongoDB, Redis, BullMQ, Next.js. [Case study](https://www.mohsinzaheer.com/work/inmind)
+- **AlfaCore**: AI education platform, built as the sole engineer. LangGraph agents that validate and correct their own output, and RAG over PDF, Word and Excel files. NestJS, React, Qdrant, PostgreSQL. [Case study](https://www.mohsinzaheer.com/work/alfacore)
+
+[See all projects](https://www.mohsinzaheer.com/projects)
+
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| Languages | TypeScript, JavaScript, Python |
+| Backend | Node.js, NestJS, Express.js, REST APIs, Socket.IO, BullMQ |
+| Frontend | React, Next.js, Angular, Redux Toolkit, Tailwind CSS |
+| AI and LLM | LangGraph, LangChain, RAG, Qdrant, OpenAI, Claude, Gemini |
+| Databases | MongoDB, PostgreSQL, Redis, MySQL, Neo4j |
+| Cloud and DevOps | AWS (S3, SQS), Docker, Kubernetes, Nginx, GitHub Actions, OpenTelemetry |
+
+## Public projects
+
+- [E-Commerce](https://github.com/oaymohsin/e-commerce): online store and admin panel in an Nx monorepo, with Stripe payments. Angular, TypeScript.
+- [Let's Chats](https://github.com/oaymohsin/Let-s-Chats): real-time private and group messaging with user accounts. Angular, Express.js, Socket.IO, MongoDB.
+- [Social Media App](https://github.com/oaymohsin/Social-Media-App): posts with image uploads and JWT authentication. Angular, Express.js, MongoDB.
+- [Chat App](https://github.com/oaymohsin/Chat-App): simple real-time chat over WebSockets. Angular, Express.js, Socket.IO.
+
+## GitHub stats
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=oaymohsin&show_icons=true&theme=tokyonight" alt="GitHub stats for oaymohsin" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oaymohsin&layout=compact&theme=tokyonight" alt="Most used languages for oaymohsin" />
 </p>
-
----
-
-### 👨‍💻 About Me
-
-- 🚀 Full Stack Engineer with expertise in building scalable and secure APIs using **NestJS**, **Node.js**, **React.js**, and **Express.js**
-- 🧠 Enthusiast in **Generative AI** and tools like **LangChain**, **LangGraph**, and **Vector DBs**
-- ☁️ Experienced with **AWS**, **Docker**, and cloud-native backend solutions
-- 💾 Worked with **MongoDB**, **PostgreSQL**, and scalable database architectures
-- 🧩 Proficient in the **MERN stack**, especially **Angular** for full-stack development
-- 👨‍🏫 Passionate about learning, sharing, and contributing to open source
-
----
-
-### 🛠️ Tech Stack
-
-#### 💻 Backend & APIs
-`NestJS` | `Node.js` | `Express.js`
-
-#### 🗃️ Databases
-`MongoDB` | `PostgreSQL`
-
-#### ☁️ Cloud & DevOps
-`AWS` | `Docker`
-
-#### 🧠 AI & LLM Tools
-`LangChain` | `LangGraph` | `VectorDBs`
-
-#### 🌐 Frontend
-`Reacct` | `Angular` | `HTML` | `TypeScript`
-
----
-
-### 📌 Pinned Projects
-
-Here are some of my notable public projects:
-
-- 🛒 [E-Commerce](https://github.com/oaymohsin/e-commerce) - A modern e-commerce backend using NestJS and TypeScript
-- 💬 [Chat App](https://github.com/oaymohsin/Chat-App) - Real-time chat application using WebSockets
-- 📱 [Social Media App](https://github.com/oaymohsin/Social-Media-App) - A full-featured social media API
-- 💭 [Let’s Chats](https://github.com/oaymohsin/Let-s-Chats) - A group messaging platform with notifications
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=oaymohsin&count_private=true&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oaymohsin&layout=compact&theme=tokyonight" />
-  <br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=oaymohsin&theme=tokyonight" />
-  <br />
-  <img src="https://github-profile-trophy.vercel.app/?username=oaymohsin&theme=darkhub&no-frame=true" />
+<p>
+  <img src="https://streak-stats.demolab.com/?user=oaymohsin&theme=tokyonight" alt="Contribution streak for oaymohsin" />
 </p>
-
-
-
----
-
-### 📫 Let's Connect
-
-- 🌐 Portfolio: [mohsinzaheer.com](https://www.mohsinzaheer.com/)
-- 📧 Email: [mohsinxaheer@gmail.com](mailto:mohsinxaheer@gmail.com)
-- 💼 LinkedIn: (https://www.linkedin.com/in/mohsin-zaheer-72b992245)
-
